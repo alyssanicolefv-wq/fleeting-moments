@@ -10,4 +10,4 @@ Sand mandalas: https://new.artsmia.org/hub/programming-events/tibetan-sand-manda
 Wave sound effect: https://www.myinstants.com/en/instant/ocean-waves-57050/
 
 
-I used Gemini as guidance on building the primary drawing function and animation for this project.
+I used Gemini as a starting point on building the primary drawing function and animation for this project.
