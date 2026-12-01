@@ -10,25 +10,30 @@ const overlay = document.getElementById('screenOverlay');
 
     let isDrawing = false;
 
-    canvas.addEventListener('mousedown', (e) => {
-      isDrawing = true;
-      ctx.beginPath();
-      ctx.moveTo(e.offsetX, e.offsetY);
-    });
+    function startDrawing(e) {
+        isDrawing = true;
+        ctx.beginPath();
+        ctx.moveTo(e.offsetX, e.offsetY);
+    }
 
-    canvas.addEventListener('mousemove', (e) => {
-      if (!isDrawing) return;
-
-      ctx.lineWidth = 15;
+    function draw(e) {
+        if (!isDrawing) return;
+        ctx.lineWidth = 15;
       ctx.lineCap = 'round';
       ctx.strokeStyle = '#886d48';
+        ctx.lineTo(e.offsetX, e.offsetY);
+        ctx.stroke();
+    }
 
-      ctx.lineTo(e.offsetX, e.offsetY);
-      ctx.stroke();
-    });
+    function stopDrawing() {
+        isDrawing = false;
+        ctx.closePath();
+    }
 
-    canvas.addEventListener('mouseup', () => isDrawing = false);
-    canvas.addEventListener('mouseleave', () => isDrawing = false);
+canvas.addEventListener('pointerdown', startDrawing);
+canvas.addEventListener('pointermove', draw);
+canvas.addEventListener('pointerup', stopDrawing);
+canvas.addEventListener('pointerout', stopDrawing);
 
     window.addEventListener('keydown', (event) => {
   // Check if the Spacebar was pressed

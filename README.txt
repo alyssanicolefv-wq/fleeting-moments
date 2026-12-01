@@ -1,7 +1,7 @@
 Fleeting Moments
 Users will draw anything they want, but will that change how they approach this after finding out it's temporary?
 
-The user can draw on the page, and reset it.
+The user can draw on the page, and reset it with the press of a button. A sound will play every time the canvas is reset.
 
 Sand Mandalas are a Tibetan Buddhist tradition. They are believed to emanate healing and purification.
 The destruction of these mandalas signifies the law of impermanence; nothing lasts forever.
