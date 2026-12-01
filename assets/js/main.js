@@ -1,8 +1,8 @@
 const canvas = document.getElementById('drawingCanvas');
-    const ctx = canvas.getContext('2d');
-
+const ctx = canvas.getContext('2d');
 const sfx = new Audio('assets/sfx/wave.mp3');
 const overlay = document.getElementById('screenOverlay');
+const restartButton=document.querySelector("#restart");
 
     // Match the canvas internal resolution to the browser window
     canvas.width = window.innerWidth;
@@ -34,6 +34,10 @@ canvas.addEventListener('pointerdown', startDrawing);
 canvas.addEventListener('pointermove', draw);
 canvas.addEventListener('pointerup', stopDrawing);
 canvas.addEventListener('pointerout', stopDrawing);
+
+function restart(){
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+}
 
     window.addEventListener('keydown', (event) => {
   // Check if the Spacebar was pressed
@@ -78,4 +82,7 @@ window.addEventListener('keydown', (event) => {
   
 }});
 
-//need an animation from CSS to play with pressing space and at the end of the timer in JS
+[countInput,scaleInput,spreadInput].forEach(control=>control.addEventListener("input",restart));
+restartButton.addEventListener("click",restart);
+window.addEventListener("resize",restart);
+window.addEventListener("load",restart);
