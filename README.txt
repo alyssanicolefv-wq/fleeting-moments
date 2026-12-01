@@ -11,3 +11,6 @@ Wave sound effect: https://www.myinstants.com/en/instant/ocean-waves-57050/
 
 
 I used Gemini as a starting point on building the primary drawing function and animation for this project.
+
+Github pages: https://github.com/alyssanicolefv-wq/fleeting-moments/deployments/github-pages
+Live Github link: https://alyssanicolefv-wq.github.io/fleeting-moments/
